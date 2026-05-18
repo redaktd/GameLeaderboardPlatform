@@ -1,0 +1,299 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\controllers\\levelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\controllers\\levelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\models\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\models\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\services\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\services\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\controllers\\scorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\controllers\\scorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\dtos\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\dtos\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\models\\gamesession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\models\\gamesession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\controllers\\leaderboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\controllers\\leaderboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\controllers\\playerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\controllers\\playerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\hubs\\leaderboardhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\hubs\\leaderboardhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\services\\playerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\services\\playerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\services\\leaderboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\services\\leaderboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\gameleaderboard.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\gameleaderboard.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|c:\\users\\a0300\\desktop\\gameprojects\\gameleaderboardplatform\\gameleaderboard.api\\models\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61C097F-AB99-45C1-B8B2-3C74D4B7B359}|GameLeaderboard.API\\GameLeaderboard.API.csproj|solutionrelative:gameleaderboard.api\\models\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LevelsController.cs",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Controllers\\LevelsController.cs",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\Controllers\\LevelsController.cs",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Controllers\\LevelsController.cs",
+              "RelativeToolTip": "GameLeaderboard.API\\Controllers\\LevelsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T07:39:21.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Program.cs",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\Program.cs",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Program.cs",
+              "RelativeToolTip": "GameLeaderboard.API\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAowFEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T11:29:43.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PlayersController.cs",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Controllers\\PlayersController.cs",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\Controllers\\PlayersController.cs",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Controllers\\PlayersController.cs",
+              "RelativeToolTip": "GameLeaderboard.API\\Controllers\\PlayersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T11:02:20.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LeaderboardController.cs",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Controllers\\LeaderboardController.cs",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\Controllers\\LeaderboardController.cs",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Controllers\\LeaderboardController.cs",
+              "RelativeToolTip": "GameLeaderboard.API\\Controllers\\LeaderboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T11:01:15.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ScoresController.cs",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Controllers\\ScoresController.cs",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\Controllers\\ScoresController.cs",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Controllers\\ScoresController.cs",
+              "RelativeToolTip": "GameLeaderboard.API\\Controllers\\ScoresController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAEwBsAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:43:43.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "GameLeaderboard.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:32:27.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GameLeaderboard.API.csproj",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\GameLeaderboard.API.csproj",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\GameLeaderboard.API.csproj",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\GameLeaderboard.API.csproj",
+              "RelativeToolTip": "GameLeaderboard.API\\GameLeaderboard.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-23T05:20:38.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LeaderboardHub.cs",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Hubs\\LeaderboardHub.cs",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\Hubs\\LeaderboardHub.cs",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Hubs\\LeaderboardHub.cs",
+              "RelativeToolTip": "GameLeaderboard.API\\Hubs\\LeaderboardHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:59:47.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LeaderboardService.cs",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Services\\LeaderboardService.cs",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\Services\\LeaderboardService.cs",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Services\\LeaderboardService.cs",
+              "RelativeToolTip": "GameLeaderboard.API\\Services\\LeaderboardService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwB4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:59:30.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SessionService.cs",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Services\\SessionService.cs",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\Services\\SessionService.cs",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Services\\SessionService.cs",
+              "RelativeToolTip": "GameLeaderboard.API\\Services\\SessionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:59:17.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PlayerService.cs",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Services\\PlayerService.cs",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\Services\\PlayerService.cs",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Services\\PlayerService.cs",
+              "RelativeToolTip": "GameLeaderboard.API\\Services\\PlayerService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAmwEEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:58:44.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DTOs.cs",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\DTOs\\DTOs.cs",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\DTOs\\DTOs.cs",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\DTOs\\DTOs.cs",
+              "RelativeToolTip": "GameLeaderboard.API\\DTOs\\DTOs.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:56:52.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "GameLeaderboard.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:56:07.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GameSession.cs",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Models\\GameSession.cs",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\Models\\GameSession.cs",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Models\\GameSession.cs",
+              "RelativeToolTip": "GameLeaderboard.API\\Models\\GameSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:55:46.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Level.cs",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Models\\Level.cs",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\Models\\Level.cs",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Models\\Level.cs",
+              "RelativeToolTip": "GameLeaderboard.API\\Models\\Level.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:55:29.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Models\\Player.cs",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\Models\\Player.cs",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\Models\\Player.cs",
+              "RelativeToolTip": "GameLeaderboard.API\\Models\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:54:54.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\appsettings.json",
+              "RelativeDocumentMoniker": "GameLeaderboard.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\a0300\\Desktop\\GameProjects\\GameLeaderboardPlatform\\GameLeaderboard.API\\appsettings.json",
+              "RelativeToolTip": "GameLeaderboard.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-20T17:45:22.188Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

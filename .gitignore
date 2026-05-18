@@ -1,0 +1,10 @@
+# .NET
+GameLeaderboard.API/bin/
+GameLeaderboard.API/obj/
+
+# React
+gameleaderboard-frontend/node_modules/
+
+# Environment
+appsettings.Development.json
+.env
