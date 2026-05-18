@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 //for local
-const BASE_URL = 'https://localhost:7114/api';
+const BASE_URL = 'https://gameleaderboardplatform-production.up.railway.app/api';
 //for production
 //const BASE_URL = import.meta.env.VITE_API_URL;
 
