@@ -65,6 +65,9 @@ namespace GameLeaderboard.API.Migrations
 
                     NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
 
+                    b.Property<float>("MinPlausibleTimeSeconds")
+                        .HasColumnType("real");
+
                     b.Property<string>("Name")
                         .IsRequired()
                         .HasColumnType("text");
@@ -80,30 +83,35 @@ namespace GameLeaderboard.API.Migrations
                         new
                         {
                             Id = 1,
+                            MinPlausibleTimeSeconds = 3f,
                             Name = "Level 1",
                             OrderIndex = 1
                         },
                         new
                         {
                             Id = 2,
+                            MinPlausibleTimeSeconds = 3f,
                             Name = "Level 2",
                             OrderIndex = 2
                         },
                         new
                         {
                             Id = 3,
+                            MinPlausibleTimeSeconds = 3f,
                             Name = "Level 3",
                             OrderIndex = 3
                         },
                         new
                         {
                             Id = 4,
+                            MinPlausibleTimeSeconds = 3f,
                             Name = "Level 4",
                             OrderIndex = 4
                         },
                         new
                         {
                             Id = 5,
+                            MinPlausibleTimeSeconds = 3f,
                             Name = "Level 5",
                             OrderIndex = 5
                         });

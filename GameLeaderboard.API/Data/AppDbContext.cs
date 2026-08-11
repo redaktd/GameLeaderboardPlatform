@@ -19,12 +19,14 @@ namespace GameLeaderboard.API.Data
             modelBuilder.Entity<GameSession>().HasOne(s => s.Player).WithMany(p => p.Sessions).HasForeignKey(s => s.PlayerId);
             modelBuilder.Entity<GameSession>().HasOne(s => s.Level).WithMany(l => l.Sessions).HasForeignKey(s => s.LevelId);
 
+            // MinPlausibleTimeSeconds starts deliberately loose so no legitimate run is
+            // rejected. Tighten each value once real completion times are on record.
             modelBuilder.Entity<Level>().HasData(
-                new Level { Id = 1, Name = "Level 1", OrderIndex = 1 },
-                new Level { Id = 2, Name = "Level 2", OrderIndex = 2 },
-                new Level { Id = 3, Name = "Level 3", OrderIndex = 3 },
-                new Level { Id = 4, Name = "Level 4", OrderIndex = 4 },
-                new Level { Id = 5, Name = "Level 5", OrderIndex = 5 }
+                new Level { Id = 1, Name = "Level 1", OrderIndex = 1, MinPlausibleTimeSeconds = 3f },
+                new Level { Id = 2, Name = "Level 2", OrderIndex = 2, MinPlausibleTimeSeconds = 3f },
+                new Level { Id = 3, Name = "Level 3", OrderIndex = 3, MinPlausibleTimeSeconds = 3f },
+                new Level { Id = 4, Name = "Level 4", OrderIndex = 4, MinPlausibleTimeSeconds = 3f },
+                new Level { Id = 5, Name = "Level 5", OrderIndex = 5, MinPlausibleTimeSeconds = 3f }
             );
         }
     }

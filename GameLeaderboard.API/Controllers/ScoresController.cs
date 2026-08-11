@@ -3,6 +3,7 @@ using GameLeaderboard.API.Hubs;
 using GameLeaderboard.API.Services;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.RateLimiting;
 using Microsoft.AspNetCore.SignalR;
 using System.Security.Claims;
 
@@ -25,13 +26,14 @@ namespace GameLeaderboard.API.Controllers
         }
 
         [HttpPost]
+        [EnableRateLimiting("score-submission")]
         public async Task<IActionResult> Submit(SubmitScoreDto dto)
         {
             var playerId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
-            
-            var session = await _sessionService.SubmitSessionAsync(playerId, dto);
-            if (session == null)
-                return BadRequest(new { message = "Invalid Level ID." });
+
+            var result = await _sessionService.SubmitSessionAsync(playerId, dto);
+            if (!result.Succeeded)
+                return BadRequest(new { message = result.Error });
 
             var updatedLeaderboard = await _leaderboardService.GetLeaderboardAsync(dto.LevelId, "time", 1, 10);
 
