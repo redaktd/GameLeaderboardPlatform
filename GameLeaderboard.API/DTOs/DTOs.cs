@@ -3,11 +3,11 @@
     public record RegisterDto(string Username, string Email, string Password);
     public record LoginDto(string Email, string Password);
     public record AuthResponseDto(string Token, string Username, int PlayerId);
+    // Score is deliberately absent: it is derived server-side from time and deaths.
     public record SubmitScoreDto(
         int LevelId,
         float TimeSeconds,
-        int Deaths,
-        int Score
+        int Deaths
     );
     public record LeaderboardEntryDto(
         int PlayerId,
