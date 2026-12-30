@@ -114,6 +114,20 @@ namespace GameLeaderboard.API.Migrations
                             MinPlausibleTimeSeconds = 3f,
                             Name = "Level 5",
                             OrderIndex = 5
+                        },
+                        new
+                        {
+                            Id = 6,
+                            MinPlausibleTimeSeconds = 3f,
+                            Name = "Level 6",
+                            OrderIndex = 6
+                        },
+                        new
+                        {
+                            Id = 7,
+                            MinPlausibleTimeSeconds = 3f,
+                            Name = "Level 7",
+                            OrderIndex = 7
                         });
                 });
 

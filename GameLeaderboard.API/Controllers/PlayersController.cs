@@ -24,6 +24,7 @@ namespace GameLeaderboard.API.Controllers
         }
 
         [HttpGet("me")]
+        [Authorize]
         public async Task<IActionResult> GetMyProfile()
         {
             var playerId = int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);

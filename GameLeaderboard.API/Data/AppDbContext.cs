@@ -26,7 +26,9 @@ namespace GameLeaderboard.API.Data
                 new Level { Id = 2, Name = "Level 2", OrderIndex = 2, MinPlausibleTimeSeconds = 3f },
                 new Level { Id = 3, Name = "Level 3", OrderIndex = 3, MinPlausibleTimeSeconds = 3f },
                 new Level { Id = 4, Name = "Level 4", OrderIndex = 4, MinPlausibleTimeSeconds = 3f },
-                new Level { Id = 5, Name = "Level 5", OrderIndex = 5, MinPlausibleTimeSeconds = 3f }
+                new Level { Id = 5, Name = "Level 5", OrderIndex = 5, MinPlausibleTimeSeconds = 3f },
+                new Level { Id = 6, Name = "Level 6", OrderIndex = 6, MinPlausibleTimeSeconds = 3f },
+                new Level { Id = 7, Name = "Level 7", OrderIndex = 7, MinPlausibleTimeSeconds = 3f }
             );
         }
     }
